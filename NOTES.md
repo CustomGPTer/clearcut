@@ -1,9 +1,9 @@
-Clearcut 1.4.1 joins TorusApps.com.
+Clearcut 1.4.2.
 
-- The Other apps tab is gone: More apps in the bottom bar and in Settings opens torusapps.com.
-- The update check reads the signed TorusApps catalogue; Update available opens Clearcut's page and nothing downloads inside the app.
-- Website, privacy and sticker-pack links go to torusapps.com; Report a problem emails hello@torusapps.com.
-- New opening: Android 12+ splash in Clearcut's colours, then a 2-second animated opening screen.
-- Settings shows Developed by Jonathan Jackson.
+- Studio projects you can come back to. Studio saves your layers, backgrounds and effects, keeps a draft of unsaved work and offers Resume Studio draft on Home.
+- Batch skips duplicates, lists any photos that failed with Retry failed photos, and can stop after the current photo.
+- Saves are checked before they count, and Save shows the final picture size.
+- Undo now covers Studio layer moves, Compare switches between Original and Edited, and free crop works on small images.
+- The cut-out engine is updated for newer phones.
 
 Installs over the earlier version and keeps everything.
