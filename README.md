@@ -12,6 +12,34 @@
 
 One tap cuts the subject out of a photo, and hand tools tidy the rest. Save it see-through, put something new behind it, or make it a WhatsApp sticker. Your photos are never uploaded.
 
+### Cutting out
+
+- **Two automatic engines:** Fine is packed inside the app, needs no internet and is the better of the two on hair and fur. Quick is Google's on-phone model and is faster.
+- **Tap to choose:** Clearcut shows each separate thing it finds: people, pets, products, vehicles. Tap the ones to keep.
+- **Hand tools that stop at the edge:** Erase, Magic, Colour and Repair, with a target that sits clear of your finger, pinch to zoom, undo and redo.
+- **Hair, Lasso and Shape:** Pick out fine strands, draw round an area, or cut to a rectangle, oval, heart or star.
+
+### Finishing
+
+- **Edges that look right:** Smooth takes out jagged steps, Feather fades the edge, Shift trims a halo and Fringe removes the old background's tint.
+- **Something new behind it:** A colour, a gradient, the original blurred, a photo of your own or a built-in backdrop, with shadow and outline.
+- **Several cut-outs at once:** Put more than one on the same canvas, then move, resize, turn, flip and reorder them.
+- **Come back to it:** Studio keeps your layers, backgrounds and effects as a project, saves a draft of unsaved work and offers to resume it from Home.
+- **Save your way:** PNG, WebP or JPG at a choice of sizes, or share straight to another app.
+
+### Quick jobs
+
+- **Product photo:** A white square with a soft shadow.
+- **ID-style photo:** A plain background in a 35 by 45 shape.
+- **Signature or logo:** Lifts the ink off the paper.
+- **Batch:** Up to 50 photos cut out in turn while you get on with something else. Duplicates are skipped, and any that fail can be retried.
+
+### Stickers
+
+- **WhatsApp sticker packs:** Gather cut-outs into a pack and add it to WhatsApp with one tap. No second app needed.
+- **Cut-outs kept:** Every finished cut-out is kept under Cut-outs, to reopen and carry on with later.
+- **New-version notice:** Clearcut tells you when a newer version is out.
+
 ## Download the Clearcut APK
 
 - **Official download:** [torusapps.com/clearcut](https://torusapps.com/clearcut/), with the app's screens, release notes and privacy X-ray.
