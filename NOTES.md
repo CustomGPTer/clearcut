@@ -1,9 +1,5 @@
-Clearcut 1.4.2.
+Clearcut 1.4.3.
 
-- Studio projects you can come back to. Studio saves your layers, backgrounds and effects, keeps a draft of unsaved work and offers Resume Studio draft on Home.
-- Batch skips duplicates, lists any photos that failed with Retry failed photos, and can stop after the current photo.
-- Saves are checked before they count, and Save shows the final picture size.
-- Undo now covers Studio layer moves, Compare switches between Original and Edited, and free crop works on small images.
-- The cut-out engine is updated for newer phones.
+- Stickers are always under WhatsApp's 100 KB limit: every attempt is checked for size and that it opens, with extra lower-detail tries for very busy pictures. If no version fits, you get a clear message instead of an oversized sticker in the pack.
 
 Installs over the earlier version and keeps everything.
