@@ -1,5 +1,7 @@
-Clearcut 1.4.3.
+Clearcut 1.4.4
 
-- Stickers are always under WhatsApp's 100 KB limit: every attempt is checked for size and that it opens, with extra lower-detail tries for very busy pictures. If no version fits, you get a clear message instead of an oversized sticker in the pack.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Clearcut follows your phone's language, or pick one in Settings > Language.
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current Clearcut to keep everything.
